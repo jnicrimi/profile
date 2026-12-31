@@ -19,17 +19,17 @@
     "@biomejs/biome": "2.6.11",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@iconify-json/simple-icons": "1.2.107",
+    "@iconify-json/simple-icons": "1.2.108",
     "@tailwindcss/vite": "4.3.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "astro-icon": "1.2.0",
-    "knip": "6.57.0",
+    "knip": "6.59.0",
     "markdownlint-cli2": "0.25.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   },
   "dependencies": {
     "@astrojs/react": "7.1.11",
